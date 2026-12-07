@@ -14,25 +14,27 @@
  * }
  */
 class Solution {
-
-    int diameter = 0;
-
-    public int diameterOfBinaryTree(TreeNode root) {
-        height(root);
-        return diameter;
+    public int height(TreeNode root) {
+        if (root == null) {
+            return -1;
+        }
+        return 1 + Math.max(height(root.left), height(root.right));
     }
 
-    public int height(TreeNode root) {
-
+    public int diameterOfBinaryTree(TreeNode root) {
         if (root == null) {
-            return 0;
+            return -1;
         }
+        int leftAns = diameterOfBinaryTree(root.left);
+        int rightAns = diameterOfBinaryTree(root.right);
+        int mid = 2 + height(root.left) + height(root.right);
 
-        int leftHeight = height(root.left);
-        int rightHeight = height(root.right);
+        int max = Math.max(leftAns, Math.max(rightAns, mid));
+        return max;
 
-        diameter = Math.max(diameter, leftHeight + rightHeight);
-
-        return 1 + Math.max(leftHeight, rightHeight);
+        // int count = height(root.left) + height(root.right);
+        // if (root.left != null) count++;
+        // if (root.right != null) count++;
+        // return count;
     }
 }
