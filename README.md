@@ -194,6 +194,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/SETHI06/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/SETHI06/leetcode/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/SETHI06/leetcode/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/SETHI06/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/SETHI06/leetcode/tree/master/0692-top-k-frequent-words) |
@@ -206,6 +207,7 @@
 | [0039-combination-sum](https://github.com/SETHI06/leetcode/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/SETHI06/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/SETHI06/leetcode/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 ## Database
 |  |
 | ------- |
@@ -256,6 +258,7 @@
 | [0101-symmetric-tree](https://github.com/SETHI06/leetcode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
@@ -265,6 +268,7 @@
 | [0101-symmetric-tree](https://github.com/SETHI06/leetcode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -279,6 +283,7 @@
 | [0101-symmetric-tree](https://github.com/SETHI06/leetcode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Trie
