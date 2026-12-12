@@ -24,23 +24,23 @@ class Solution {
         return isMirror(root.left, root.right);
     }
 
-    public boolean isMirror(TreeNode left, TreeNode right) {
+    public boolean isMirror(TreeNode n1, TreeNode n2) {
 
         // both nodes are null
-        if (left == null && right == null) {
+        if (n1 == null && n2 == null) {
             return true;
         }
 
         // only one node is null
-        if (left == null || right == null) {
+        if (n1 == null || n2 == null) {
             return false;
         }
 
-        if (left.val != right.val) {
+        if (n1.val != n2.val) {
             return false;
         }
 
-        return isMirror(left.left, right.right) &&
-               isMirror(left.right, right.left);
+        return isMirror(n1.left, n2.right) &&
+               isMirror(n1.right, n2.left);
     }
 }
