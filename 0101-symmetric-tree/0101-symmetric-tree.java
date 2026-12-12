@@ -14,19 +14,33 @@
  * }
  */
 class Solution {
+
     public boolean isSymmetric(TreeNode root) {
-        return isMirror(root.left, root.right);
-    }
-    
-    private boolean isMirror(TreeNode n1, TreeNode n2) {
-        if (n1 == null && n2 == null) {
+
+        if (root == null) {
             return true;
         }
-        
-        if (n1 == null || n2 == null) {
+
+        return isMirror(root.left, root.right);
+    }
+
+    public boolean isMirror(TreeNode left, TreeNode right) {
+
+        // both nodes are null
+        if (left == null && right == null) {
+            return true;
+        }
+
+        // only one node is null
+        if (left == null || right == null) {
             return false;
         }
-        
-        return n1.val == n2.val && isMirror(n1.left, n2.right) && isMirror(n1.right, n2.left);
+
+        if (left.val != right.val) {
+            return false;
+        }
+
+        return isMirror(left.left, right.right) &&
+               isMirror(left.right, right.left);
     }
 }
