@@ -265,6 +265,7 @@
 | [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -297,6 +298,7 @@
 | [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/SETHI06/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Trie
 |  |
 | ------- |
@@ -310,6 +312,7 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/SETHI06/leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Lifting
 |  |
 | ------- |
