@@ -110,6 +110,7 @@
 | [0041-first-missing-positive](https://github.com/SETHI06/leetcode/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/SETHI06/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/SETHI06/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/SETHI06/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/SETHI06/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/SETHI06/leetcode/tree/master/0692-top-k-frequent-words) |
@@ -143,6 +144,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/SETHI06/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0387-first-unique-character-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/SETHI06/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Dynamic Programming
 |  |
@@ -196,6 +198,7 @@
 | [0014-longest-common-prefix](https://github.com/SETHI06/leetcode/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/SETHI06/leetcode/tree/master/0257-binary-tree-paths) |
+| [0387-first-unique-character-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/SETHI06/leetcode/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/SETHI06/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/SETHI06/leetcode/tree/master/0692-top-k-frequent-words) |
@@ -245,6 +248,7 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/SETHI06/leetcode/tree/master/0274-h-index) |
+| [0387-first-unique-character-in-a-string](https://github.com/SETHI06/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/SETHI06/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/SETHI06/leetcode/tree/master/0692-top-k-frequent-words) |
 ## Bucket Sort
